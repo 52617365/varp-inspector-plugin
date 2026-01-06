@@ -24,7 +24,7 @@ public class VarpInspectorOverlay extends OverlayPanel
 		super(plugin);
 		this.plugin = plugin;
 		this.config = config;
-		setPosition(OverlayPosition.TOP_LEFT);
+		setPosition(OverlayPosition.BOTTOM_LEFT);
 		setPriority(OverlayPriority.HIGH);
 	}
 
